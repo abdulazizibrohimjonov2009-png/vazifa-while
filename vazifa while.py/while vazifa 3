@@ -1,0 +1,17 @@
+height = 1000
+speed = 0
+
+while height > 0:
+    speed += 10
+    fuel = int(input("Yoqilg'i miqdori (0-5): "))
+    if fuel < 0: fuel = 0
+    if fuel > 5: fuel = 5
+    speed -= fuel
+    height -= speed
+    print("Balandlik:", max(height, 0), "Tezlik:", speed)
+
+if speed > 5:
+    print("Kema halokatga uchradi! Yakuniy tezlik:", speed)
+else:
+    print("Kema muvaffaqiyatli qo'ndi! Yakuniy tezlik:", speed)
+

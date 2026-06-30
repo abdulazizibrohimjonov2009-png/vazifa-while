@@ -1,0 +1,16 @@
+H = int(input("Quduq chuqurligini kiriting (H): "))
+U = int(input("Kunduzi chiqadigan metr (U): "))
+D = int(input("Kechasi tushadigan metr (D): "))
+
+day = 0
+height = 0
+
+while True:
+    day += 1
+    height += U
+    if height >= H:
+        break
+    height -= D
+
+print("Baqa", day, "kunda quduqdan chiqadi.")
+

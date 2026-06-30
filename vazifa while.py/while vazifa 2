@@ -1,0 +1,15 @@
+S = int(input("Hamyondagi boshlang'ich pul (S): "))
+X = int(input("Har safar olinadigan pul (X): "))
+
+count = 0
+while True:
+    if S < X:
+        print("Hamyon", count, "marta olgandan keyin bo'shadi.")
+        break
+    S -= X
+    S *= 2
+    count += 1
+    if count > 1000: 
+        print("Pul cheksiz ko'payib ketadi.")
+        break
+

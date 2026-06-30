@@ -1,0 +1,14 @@
+N = int(input("Shahar aholisi sonini kiriting: "))
+K = int(input("Bir zombi har kuni necha odamni tishlaydi: "))
+
+zombi = 1
+kun = 0
+
+while zombi < N:
+    print(f"{kun}-kun: {zombi} ta zombi")
+    zombi += zombi * K
+    kun += 1
+
+print(f"{kun}-kun: {zombi} ta zombi")
+print("Butun shahar zombiga aylanishi uchun", kun, "kun kerak bo‘ladi.")
+
